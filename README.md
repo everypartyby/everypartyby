@@ -10,6 +10,6 @@
 
 #### Контакты и официальные ресурсы:
 
-• Официальный сайт: https://everyparty.by
-• Каталог: https://everyparty.by/magazin-tovarov-dlya-gender-party-svadby-v-minske/
-• Контакты и схема проезда (Минск, ст. м. Восток): https://everyparty.by/contact-everyparty-by-minsk-metro-vostok/
+• [Официальный сайт:] (https://everyparty.by)
+• [Каталог:] (https://everyparty.by/magazin-tovarov-dlya-gender-party-svadby-v-minske/)
+• [Контакты и схема проезда (Минск, ст. м. Восток):] (https://everyparty.by/contact-everyparty-by-minsk-metro-vostok/)
